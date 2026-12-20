@@ -10,8 +10,18 @@ android {
         applicationId "com.zape.basta"
         minSdk 24
         targetSdk 34
-        versionCode 110
-        versionName "1.1.0"
+        versionCode 111
+        versionName "1.1.1"
+    }
+
+    // Firma fija: asi cada version nueva se instala encima de la anterior
+    signingConfigs {
+        debug {
+            storeFile file('basta.keystore')
+            storePassword 'bastazape'
+            keyAlias 'basta'
+            keyPassword 'bastazape'
+        }
     }
 
     buildTypes {
